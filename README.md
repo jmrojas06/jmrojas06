@@ -88,7 +88,7 @@ Jupyter Notebook  ██████░░░░░░  1
 Python            ██████░░░░░░  1
 ```
 
-<sub>Actualizado el 23 nov 2026 por una GitHub Action. Aquí solo aparece lo público.</sub>
+<sub>Actualizado el 30 nov 2026 por una GitHub Action. Aquí solo aparece lo público.</sub>
 <!-- VIVO:FIN -->
 
 <img src="assets/regla.jpg" width="100%" alt="">
